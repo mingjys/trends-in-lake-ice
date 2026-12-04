@@ -12,9 +12,11 @@ This repository contains the R scripts and relevant data files downloaded from t
   - `liag_ice.csv`: data from the NSIDC of ice cover durations of lakes and rivers in the Northern Hemisphere.
   - `liag_info.csv`: data from the NSIDC of physical characteristics of those lakes and rivers.
   - `uat4_tb_v04r00_avrg_chtlt_s197812_e202312_c20240104.nc`: global data from the NOAA of monthly average 2.5 degree gridded brightness temperatures of the Lower Troposphere.
+  - `tb_icd_nogroup.csv`: data containing the year, lake, ice cover duration, and brightness temperatures. 
   - `corrs20.csv`: data of the correlation between yearly ice cover duration and the yearly average brightness temperature.
 - `Rscripts/`
-  - `icessacode.R`: general R script containing code for SSA and generation of `corrs20.csv`. 
+  - `icessacode.R`: general R script containing code for SSA and generation of `corrs20.csv` and `tb_icd_nogroup.csv`.
+  - `pca_clustering_classification.R`: R script corresponding to the Classification section. 
   - `spatial_interpolation.R`: R script for inverse-distance weighting. 
 - `LICENSE`: the standard MIT license, and 
 - `README.md`: read at your own peril.
