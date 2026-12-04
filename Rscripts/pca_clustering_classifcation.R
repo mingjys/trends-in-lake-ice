@@ -7,7 +7,7 @@ library(ggplot2)
 library(rpart)
 library(rpart.plot)
 #Assigning dataset
-lake_data <- Extend_Duration_vs_12_Months_Sheet1_1_
+lake_data <- read.csv("https://raw.githubusercontent.com/mingjys/trends-in-lake-ice/refs/heads/main/data/tb_icd_nogroup.csv")
 #Checking dataset dimensions and missing values
 dim(lake_data)
 sum(is.na(lake_data))
